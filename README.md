@@ -1,7 +1,6 @@
 <div align="center">
 
-<!-- SUGGESTION: Replace this placeholder with a sleek, high-quality banner image of your application UI -->
-![Project Banner Placeholder](https://via.placeholder.com/1200x400/0f172a/38bdf8?text=YouTube+Video+Downloader)
+![YouTube Video Downloader Banner](docs/images/banner.png)
 
 # ⚡ YouTube Video Downloader
 
